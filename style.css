@@ -1,0 +1,246 @@
+
+/* USTAWIENIA OGÓLNE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* NAWIGACJA */
+
+.navbar {
+    width: 100%;
+    background-color: #212529;
+    padding: 25px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* LOGO */
+
+.logo {
+    color: #ffc800;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    font-style: italic;
+}
+
+
+/* MENU */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffc800;
+}
+
+
+/* PIERWSZY KONTENER - HERO */
+
+.hero {
+    height: 750px;
+    width: 100%;
+
+    background-image:
+    
+    
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* TEKST W HERO */
+
+.hero-content {
+    color: white;
+    margin-top: 70px;
+}
+
+.hero-subtitle {
+    font-family: 'Roboto Slab', serif;
+    font-size: 36px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+
+/* PRZYCISK */
+
+.hero-button {
+    display: inline-block;
+    background-color: #ffc800;
+    color: white;
+
+    padding: 22px 40px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #e6b400;
+}
+
+
+/* DRUGI KONTENER - SERVICES */
+
+.services {
+    width: 100%;
+    background-color: white;
+    padding: 120px 0;
+}
+
+
+/* KONTENER WEWNĘTRZNY */
+
+.services-container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* NAGŁÓWEK SEKCJI */
+
+.services-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.services-heading h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: #212529;
+    margin-bottom: 15px;
+}
+
+.services-heading p {
+    font-family: 'Roboto Slab', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #6c757d;
+}
+
+
+/* TRZY KOLUMNY */
+
+.services-items {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 35px;
+}
+
+
+/* POJEDYNCZA KOLUMNA */
+
+.service-item {
+    flex: 1;
+    padding: 10px;
+}
+
+.service-icon {
+    width: 120px;
+    height: 120px;
+    background-color: #ffc800;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 25px;
+}
+
+.service-icon i {
+    color: white;
+    font-size: 55px;
+}
+
+
+.service-item h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 15px;
+}
+
+
+.service-item p {
+    font-family: 'Roboto Slab', serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #6c757d;
+}
+
+
+/* WERSJA NA TELEFONY */
+
+@media (max-width: 768px) {
+
+    .services {
+        padding: 80px 0;
+    }
+
+    .services-items {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .services-heading h2 {
+        font-size: 32px;
+    }
+
+}
